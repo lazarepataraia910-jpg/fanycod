@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<script>/* იერსახე პირველივე კადრიდან (დღე/ღამე) — თორემ დღის რეჟიმში ჯერ შავი ჩანდა, მერე თეთრი; boot — ჩატვირთვის ეკრანი თამაშის კოდის გაშვებამდე */document.documentElement.classList.add('boot');try{var s=JSON.parse(localStorage.getItem('codequest.v1')||'null');var m=s&&s.settings&&s.settings.mode;if(m==='night')document.documentElement.dataset.theme='dark';if(m==='play'||m==='pixel')document.documentElement.dataset.style=m}catch(e){}</script>
+<script>/* იერსახე პირველივე კადრიდან (დღე/ღამე) — თორემ დღის რეჟიმში ჯერ შავი ჩანდა, მერე თეთრი; boot — ჩატვირთვის ეკრანი თამაშის კოდის გაშვებამდე */document.documentElement.classList.add('boot');try{var s=JSON.parse(localStorage.getItem('codequest.v1')||'null');var m=(s&&s.settings&&s.settings.mode)||'pixel';if(m==='night')document.documentElement.dataset.theme='dark';if(m==='play'||m==='pixel')document.documentElement.dataset.style=m}catch(e){}</script>
 <title>CodeQuest: ბიტის თავგადასავალი</title>
 <meta name="description" content="სასწავლო თამაში ბავშვებისთვის: ისწავლე პროგრამირება ნულიდან ქართულად — 19 ენა (JavaScript, Python, Node.js, HTML, CSS, C++ და სხვ.), 9500 ლეველი, რობოტ ბიტთან ერთად.">
 <link rel="manifest" href="manifest.webmanifest">
@@ -16762,7 +16762,7 @@ const SAVE_KEY = 'codequest.v1';
 function defaultProgress() {
   return {
     v: 1, name: '', started: false, levels: {}, ach: {}, bonusXP: 0,
-    settings: { theme: 'light', sound: true, speed: 2, font: 15, unlockAll: false, learn: 'blocks' },   // learn: 'blocks' — ააწყე ბლოკებით, 'type' — გადაწერე ასო-ასო
+    settings: { theme: 'light', mode: 'pixel', sound: true, speed: 2, font: 15, unlockAll: false, learn: 'blocks' },   // learn: 'blocks' — ააწყე ბლოკებით, 'type' — გადაწერე ასო-ასო
     skin: { color: 'classic', hat: 'none', antenna: 'ball', eyes: 'none', neck: 'none', top: 'none', back: 'none', feet: 'none' }, etheme: 'default',
     owned: [], spent: 0,   // ბიტის გარდერობი: ნაყიდი ნივთები ('slot:id') და დახარჯული XP
     stats: { runs: 0, fails: 0, hints: 0, playMs: 0, sandboxMaps: [], stepUsed: false, styled: false },
